@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="135" height="50" viewBox="0 0 135 50" role="img" aria-label="Github">
+<title>Github</title>
+<rect width="135" height="50" rx="25" fill="#4A2545"/>
+<text x="26" y="30" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="13" letter-spacing="2.4" fill="#FBF6F0" textLength="57" lengthAdjust="spacing">GITHUB</text>
+<path d="M97 31.0 L109 19.0 M100 19.0 L109 19.0 L109 28.0" stroke="#FBF6F0" stroke-width="1.8" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="330" viewBox="0 0 1000 330" role="img" aria-label="Toolkit. Languages: Java, C++, C#, JavaScript, Python. Frontend: HTML, CSS, React. Backend: Node.js, Express.js, Spring Boot. Data: MongoDB, MongoDB Atlas, SQL Server. Tools: Git, GitHub, Linux, VS Code, Visual Studio. In progress: DSA, backend engineering, machine learning, data analytics, human-centred AI.">
+<title>Toolkit. Languages: Java, C++, C#, JavaScript, Python. Frontend: HTML, CSS, React. Backend: Node.js, Express.js, Spring Boot. Data: MongoDB, MongoDB Atlas, SQL Server. Tools: Git, GitHub, Linux, VS Code, Visual Studio. In progress: DSA, backend engineering, machine learning, data analytics, human-centred AI.</title>
+<style>
+  .col { animation: up .8s ease both; }
+  @keyframes up { from { opacity: 0; transform: translateY(8px); } to { opacity: 1; transform: none; } }
+  .pulse { animation: pulse 2.4s ease-in-out infinite; }
+  @keyframes pulse { 50% { opacity: .25; } }
+</style>
+<rect x=".75" y=".75" width="998.5" height="328.5" rx="18" fill="#FBF6F0" stroke="#EBDDE2" stroke-width="1.5"/>
+<text x="48" y="44" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11" letter-spacing="2.6" fill="#8A7690">FIG. 1  /  EVERYTHING CURRENTLY ON THE WORKBENCH</text>
+<line x1="48" y1="62" x2="952" y2="62" stroke="#4A2545" stroke-opacity=".15"/>
+<g class="col" style="animation-delay:0.15s">
+<text x="44" y="100" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11" letter-spacing="2.2" fill="#A85670">LANGUAGES</text>
+<text x="44" y="142" font-family="Georgia, 'Iowan Old Style', 'Palatino Linotype', 'Book Antiqua', 'DejaVu Serif', serif" font-size="19" fill="#3A2A3F">Java</text>
+<text x="44" y="176" font-family="Georgia, 'Iowan Old Style', 'Palatino Linotype', 'Book Antiqua', 'DejaVu Serif', serif" font-size="19" fill="#3A2A3F">C++</text>
+<text x="44" y="210" font-family="Georgia, 'Iowan Old Style', 'Palatino Linotype', 'Book Antiqua', 'DejaVu Serif', serif" font-size="19" fill="#3A2A3F">C#</text>
+<text x="44" y="244" font-family="Georgia, 'Iowan Old Style', 'Palatino Linotype', 'Book Antiqua', 'DejaVu Serif', serif" font-size="19" fill="#3A2A3F">JavaScript</text>
+<text x="44" y="278" font-family="Georgia, 'Iowan Old Style', 'Palatino Linotype', 'Book Antiqua', 'DejaVu Serif', serif" font-size="19" fill="#3A2A3F">Python</text>
+</g>
+<g class="col" style="animation-delay:0.27s">
+<line x1="152" y1="88" x2="152" y2="298" stroke="#4A2545" stroke-opacity=".12"/>
+<text x="172" y="100" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11" letter-spacing="2.2" fill="#A85670">FRONTEND</text>
+<text x="172" y="142" font-family="Georgia, 'Iowan Old Style', 'Palatino Linotype', 'Book Antiqua', 'DejaVu Serif', serif" font-size="19" fill="#3A2A3F">HTML</text>
+<text x="172" y="176" font-family="Georgia, 'Iowan Old Style', 'Palatino Linotype', 'Book Antiqua', 'DejaVu Serif', serif" font-size="19" fill="#3A2A3F">CSS</text>
+<text x="172" y="210" font-family="Georgia, 'Iowan Old Style', 'Palatino Linotype', 'Book Antiqua', 'DejaVu Serif', serif" font-size="19" fill="#3A2A3F">React</text>
+</g>
+<g class="col" style="animation-delay:0.39s">
+<line x1="248" y1="88" x2="248" y2="298" stroke="#4A2545" stroke-opacity=".12"/>
+<text x="268" y="100" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11" letter-spacing="2.2" fill="#A85670">BACKEND</text>
+<text x="268" y="142" font-family="Georgia, 'Iowan Old Style', 'Palatino Linotype', 'Book Antiqua', 'DejaVu Serif', serif" font-size="19" fill="#3A2A3F">Node.js</text>
+<text x="268" y="176" font-family="Georgia, 'Iowan Old Style', 'Palatino Linotype', 'Book Antiqua', 'DejaVu Serif', serif" font-size="19" fill="#3A2A3F">Express.js</text>
+<text x="268" y="210" font-family="Georgia, 'Iowan Old Style', 'Palatino Linotype', 'Book Antiqua', 'DejaVu Serif', serif" font-size="19" fill="#3A2A3F">Spring Boot</text>
+</g>
+<g class="col" style="animation-delay:0.51s">
+<line x1="390" y1="88" x2="390" y2="298" stroke="#4A2545" stroke-opacity=".12"/>
+<text x="410" y="100" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11" letter-spacing="2.2" fill="#A85670">DATA</text>
+<text x="410" y="142" font-family="Georgia, 'Iowan Old Style', 'Palatino Linotype', 'Book Antiqua', 'DejaVu Serif', serif" font-size="19" fill="#3A2A3F">MongoDB</text>
+<text x="410" y="176" font-family="Georgia, 'Iowan Old Style', 'Palatino Linotype', 'Book Antiqua', 'DejaVu Serif', serif" font-size="19" fill="#3A2A3F">MongoDB Atlas</text>
+<text x="410" y="210" font-family="Georgia, 'Iowan Old Style', 'Palatino Linotype', 'Book Antiqua', 'DejaVu Serif', serif" font-size="19" fill="#3A2A3F">SQL Server</text>
+</g>
+<g class="col" style="animation-delay:0.63s">
+<line x1="554" y1="88" x2="554" y2="298" stroke="#4A2545" stroke-opacity=".12"/>
+<text x="574" y="100" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11" letter-spacing="2.2" fill="#A85670">TOOLS</text>
+<text x="574" y="142" font-family="Georgia, 'Iowan Old Style', 'Palatino Linotype', 'Book Antiqua', 'DejaVu Serif', serif" font-size="19" fill="#3A2A3F">Git</text>
+<text x="574" y="176" font-family="Georgia, 'Iowan Old Style', 'Palatino Linotype', 'Book Antiqua', 'DejaVu Serif', serif" font-size="19" fill="#3A2A3F">GitHub</text>
+<text x="574" y="210" font-family="Georgia, 'Iowan Old Style', 'Palatino Linotype', 'Book Antiqua', 'DejaVu Serif', serif" font-size="19" fill="#3A2A3F">Linux</text>
+<text x="574" y="244" font-family="Georgia, 'Iowan Old Style', 'Palatino Linotype', 'Book Antiqua', 'DejaVu Serif', serif" font-size="19" fill="#3A2A3F">VS Code</text>
+<text x="574" y="278" font-family="Georgia, 'Iowan Old Style', 'Palatino Linotype', 'Book Antiqua', 'DejaVu Serif', serif" font-size="19" fill="#3A2A3F">Visual Studio</text>
+</g>
+<g class="col" style="animation-delay:0.75s">
+<line x1="718" y1="88" x2="718" y2="298" stroke="#4A2545" stroke-opacity=".12"/>
+<text x="738" y="100" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11" letter-spacing="2.2" fill="#A85670">IN PROGRESS</text>
+<circle class="pulse" cx="846" cy="96" r="4" fill="#C8758A"/>
+<text x="738" y="142" font-family="Georgia, 'Iowan Old Style', 'Palatino Linotype', 'Book Antiqua', 'DejaVu Serif', serif" font-style="italic" font-size="17" fill="#4A2545">DSA</text>
+<text x="738" y="176" font-family="Georgia, 'Iowan Old Style', 'Palatino Linotype', 'Book Antiqua', 'DejaVu Serif', serif" font-style="italic" font-size="17" fill="#4A2545">Backend engineering</text>
+<text x="738" y="210" font-family="Georgia, 'Iowan Old Style', 'Palatino Linotype', 'Book Antiqua', 'DejaVu Serif', serif" font-style="italic" font-size="17" fill="#4A2545">Machine learning</text>
+<text x="738" y="244" font-family="Georgia, 'Iowan Old Style', 'Palatino Linotype', 'Book Antiqua', 'DejaVu Serif', serif" font-style="italic" font-size="17" fill="#4A2545">Data analytics</text>
+<text x="738" y="278" font-family="Georgia, 'Iowan Old Style', 'Palatino Linotype', 'Book Antiqua', 'DejaVu Serif', serif" font-style="italic" font-size="17" fill="#4A2545">Human-centred AI</text>
+</g>
+</svg>

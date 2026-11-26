@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="118" viewBox="0 0 1000 118" role="img" aria-label="p.02 EDITOR'S LETTER: Hi, I'm Arpana. Pull up a chair.">
+<title>p.02 EDITOR'S LETTER: Hi, I'm Arpana. Pull up a chair.</title>
+<style>
+  .rule { stroke-dasharray: 1000; animation: draw 1.6s ease both .2s; }
+  @keyframes draw { from { stroke-dashoffset: 1000; } to { stroke-dashoffset: 0; } }
+</style>
+<text x="0" y="36" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="13" fill="#A85670">p.02</text>
+<text x="64" y="36" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="12.5" letter-spacing="3.2" fill="#8A7690" textLength="154" lengthAdjust="spacing">EDITOR'S LETTER</text>
+<line class="rule" x1="239" y1="32" x2="978" y2="32" stroke="#4A2545" stroke-opacity=".25"/>
+<path d="M990 27 L995 32 L990 37 L985 32 Z" fill="#A85670"/>
+<text x="-2" y="94" font-family="Georgia, 'Iowan Old Style', 'Palatino Linotype', 'Book Antiqua', 'DejaVu Serif', serif" font-style="italic" font-size="42" fill="#4A2545">Hi, I'm Arpana. Pull up a chair.</text>
+</svg>

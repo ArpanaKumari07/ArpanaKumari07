@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="118" viewBox="0 0 1000 118" role="img" aria-label="p.03 THE TOOLKIT: What I reach for when I build.">
+<title>p.03 THE TOOLKIT: What I reach for when I build.</title>
+<style>
+  .rule { stroke-dasharray: 1000; animation: draw 1.6s ease both .2s; }
+  @keyframes draw { from { stroke-dashoffset: 1000; } to { stroke-dashoffset: 0; } }
+</style>
+<text x="0" y="36" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="13" fill="#EBA3B7">p.03</text>
+<text x="64" y="36" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="12.5" letter-spacing="3.2" fill="#BBA9CF" textLength="112" lengthAdjust="spacing">THE TOOLKIT</text>
+<line class="rule" x1="197" y1="32" x2="978" y2="32" stroke="#F4E6EC" stroke-opacity=".25"/>
+<path d="M990 27 L995 32 L990 37 L985 32 Z" fill="#EBA3B7"/>
+<text x="-2" y="94" font-family="Georgia, 'Iowan Old Style', 'Palatino Linotype', 'Book Antiqua', 'DejaVu Serif', serif" font-style="italic" font-size="42" fill="#F4E6EC">What I reach for when I build.</text>
+</svg>

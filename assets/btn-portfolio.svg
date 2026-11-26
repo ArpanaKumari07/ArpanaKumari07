@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="165" height="50" viewBox="0 0 165 50" role="img" aria-label="Portfolio">
+<title>Portfolio</title>
+<rect width="165" height="50" rx="25" fill="#DCD2EE"/>
+<text x="26" y="30" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="13" letter-spacing="2.4" fill="#4A2545" textLength="87" lengthAdjust="spacing">PORTFOLIO</text>
+<path d="M127 31.0 L139 19.0 M130 19.0 L139 19.0 L139 28.0" stroke="#4A2545" stroke-width="1.8" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

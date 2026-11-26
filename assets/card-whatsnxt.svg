@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="560" height="380" viewBox="0 0 560 380" role="img" aria-label="WhatsNxt?: A to-do list with a pulse: every task counts down by the second, and when time runs out it beeps, buzzes and flashes until you notice. Features: Auto-sorts by priority, then by whichever deadline is closest; Today / Tomorrow / Later / Overdue filters; Alert tones synthesised in-browser with the Web Audio API. Built with HTML, CSS, JavaScript, Web Audio API.">
+<title>WhatsNxt?: A to-do list with a pulse: every task counts down by the second, and when time runs out it beeps, buzzes and flashes until you notice. Features: Auto-sorts by priority, then by whichever deadline is closest; Today / Tomorrow / Later / Overdue filters; Alert tones synthesised in-browser with the Web Audio API. Built with HTML, CSS, JavaScript, Web Audio API.</title>
+<defs><clipPath id="c01"><rect width="560" height="380" rx="18"/></clipPath></defs>
+<g clip-path="url(#c01)">
+  <rect width="560" height="380" fill="#FBF6F0"/>
+  <circle cx="520" cy="350" r="150" fill="#F2D4DA" opacity=".55"/>
+  <text x="536" y="358" text-anchor="end" font-family="Georgia, 'Iowan Old Style', 'Palatino Linotype', 'Book Antiqua', 'DejaVu Serif', serif" font-size="150" fill="#4A2545" fill-opacity=".07">01</text>
+</g>
+<rect x=".75" y=".75" width="558.5" height="378.5" rx="18" fill="none" stroke="#EBDDE2" stroke-width="1.5"/>
+<text x="32" y="44" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11.5" letter-spacing="2.6" fill="#A85670">01  /  PRODUCTIVITY</text>
+<g><rect x="474" y="26" width="56" height="24" rx="12" fill="#4A2545"/>
+<circle cx="488" cy="38" r="3.5" fill="#8FD6A9"><animate attributeName="opacity" values="1;.2;1" dur="2s" repeatCount="indefinite"/></circle>
+<text x="497" y="42.5" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11" letter-spacing="1.5" fill="#FBF6F0">LIVE</text></g>
+<text x="30" y="96" font-family="Georgia, 'Iowan Old Style', 'Palatino Linotype', 'Book Antiqua', 'DejaVu Serif', serif" font-size="36" fill="#4A2545">WhatsNxt?</text>
+<text x="32" y="132" font-family="Georgia, 'Iowan Old Style', 'Palatino Linotype', 'Book Antiqua', 'DejaVu Serif', serif" font-style="italic" font-size="17" fill="#3A2A3F">A to-do list with a pulse: every task counts down by the</text>
+<text x="32" y="156" font-family="Georgia, 'Iowan Old Style', 'Palatino Linotype', 'Book Antiqua', 'DejaVu Serif', serif" font-style="italic" font-size="17" fill="#3A2A3F">second, and when time runs out it beeps, buzzes and</text>
+<text x="32" y="180" font-family="Georgia, 'Iowan Old Style', 'Palatino Linotype', 'Book Antiqua', 'DejaVu Serif', serif" font-style="italic" font-size="17" fill="#3A2A3F">flashes until you notice.</text>
+<path d="M37 209 L41 213 L37 217 L33 213 Z" fill="#C8758A"/>
+<text x="52" y="218" font-family="'Helvetica Neue', 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14.5" fill="#3A2A3F">Auto-sorts by priority, then by whichever deadline is closest</text>
+<path d="M37 236 L41 240 L37 244 L33 240 Z" fill="#C8758A"/>
+<text x="52" y="245" font-family="'Helvetica Neue', 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14.5" fill="#3A2A3F">Today / Tomorrow / Later / Overdue filters</text>
+<path d="M37 263 L41 267 L37 271 L33 267 Z" fill="#C8758A"/>
+<text x="52" y="272" font-family="'Helvetica Neue', 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14.5" fill="#3A2A3F">Alert tones synthesised in-browser with the Web Audio API</text>
+<rect x="32" y="322" width="49" height="26" rx="13" fill="none" stroke="#4A2545" stroke-opacity=".35"/>
+<text x="43" y="339.5" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11.5" fill="#4A2545" textLength="27" lengthAdjust="spacing">HTML</text>
+<rect x="88.68" y="322" width="42" height="26" rx="13" fill="none" stroke="#4A2545" stroke-opacity=".35"/>
+<text x="99.68" y="339.5" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11.5" fill="#4A2545" textLength="20" lengthAdjust="spacing">CSS</text>
+<rect x="138.69" y="322" width="89" height="26" rx="13" fill="none" stroke="#4A2545" stroke-opacity=".35"/>
+<text x="149.69" y="339.5" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11.5" fill="#4A2545" textLength="67" lengthAdjust="spacing">JavaScript</text>
+<rect x="235.39" y="322" width="109" height="26" rx="13" fill="none" stroke="#4A2545" stroke-opacity=".35"/>
+<text x="246.39" y="339.5" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11.5" fill="#4A2545" textLength="87" lengthAdjust="spacing">Web Audio API</text>
+</svg>
